@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>HR AI Chatbot & COE — Case Study | John Derick A. Go</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Case study: HR AI assistant answering HR Policies, Legal, and Compliance; automated COE; audit-ready.">
+  <link rel="icon" href="/assets/favicon.svg">
+  <style>
+    :root{
+      --bg:#0c0f14; --panel:#0f141b; --ink:#e6edf3; --muted:#a8b3bf; --brand:#4c8cf5; --line:rgba(255,255,255,.08);
+      --radius:16px; --radius-sm:12px; --shadow:0 20px 60px rgba(0,0,0,.45); --container:1100px;
+    }
+    *{box-sizing:border-box} body{margin:0; font-family:system-ui,-apple-system,Segoe UI,Inter,Roboto,Arial,sans-serif; background:var(--bg); color:var(--ink)}
+    .container{max-width:var(--container); margin:0 auto; padding:0 18px}
+    .hero{ padding:90px 0 30px; border-bottom:1px solid var(--line);
+      background: radial-gradient(1200px 600px at 80% -10%, rgba(76,140,245,.15), transparent 60%),
+                  radial-gradient(1000px 500px at 10% 0%, rgba(138,92,246,.12), transparent 55%),
+                  var(--bg);}
+    .badge{ display:inline-block; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:#dbe7ff; background:rgba(76,140,245,.12); border:1px solid rgba(76,140,245,.4); padding:6px 12px; border-radius:999px;}
+    h1{ font-size:40px; letter-spacing:-.02em; margin:14px 0 6px;}
+    .meta{ color:var(--muted); margin:0 0 14px;}
+    .lede{ max-width:820px; color:#d2dae4; line-height:1.55; font-size:18px; margin:10px 0 0; }
+    .stats{ display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin:22px 0 12px;}
+    .stat{ text-align:center; background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,0)); border:1px solid var(--line); border-radius:var(--radius-sm); padding:14px; box-shadow:var(--shadow);}
+    .num{ font-size:26px; font-weight:700;} .label{ color:var(--muted); font-size:13px; }
+    .mock{ border:1px solid var(--line); border-radius:var(--radius); padding:14px; box-shadow:var(--shadow); background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,0));}
+    .mock img{ width:100%; border-radius:12px; display:block;}
+    .grid{ display:grid; grid-template-columns:repeat(12,1fr); gap:16px; margin:24px 0;}
+    .card{ grid-column: span 6; background: var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:18px;}
+    .card h2{ margin:0 0 8px; font-size:18px; }
+    .list{ margin:0; padding-left:18px; color:#cfd8e3;}
+    .list li{ margin:6px 0;}
+    .chips{ display:flex; flex-wrap:wrap; gap:8px; }
+    .chip{ display:inline-flex; align-items:center; gap:8px; padding:8px 10px; border-radius:999px; border:1px solid rgba(255,255,255,.12); background: rgba(255,255,255,.03); color:#dbe7ff; font-size:13px;}
+    .quote{ margin:20px 0 0; padding:18px; border-left:4px solid rgba(76,140,245,.6); background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.0)); border:1px solid var(--line); border-radius: var(--radius); font-style: italic; color:#d6deea;}
+    .quote cite{ display:block; margin-top:8px; font-style:normal; color:var(--muted); }
+    .back{ display:inline-flex; margin:18px 0 40px; color:#dbe7ff; text-decoration:none; border:1px solid rgba(255,255,255,.16); padding:10px 14px; border-radius:12px; background: rgba(255,255,255,.04);}
+    footer{ color:var(--muted); text-align:center; padding:18px 0 40px;}
+    @media(max-width:960px){ .stats{grid-template-columns:repeat(2,1fr);} .card{ grid-column: span 12; } h1{ font-size:32px;} }
+  </style>
+  <!-- Open Graph -->
+  <meta property="og:title" content="HR AI Chatbot & COE — Case Study">
+  <meta property="og:description" content="55–65% ticket deflection, COE <30 minutes, audit-ready.">
+  <meta property="og:image" content="[johnderickgo.github.io](https://johnderickgo.github.io/assets/hero-chatbot-mockup.png)">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+  <section class="hero">
+    <div class="container">
+      <div class="badge">Case Study</div>
+      <h1>HR AI Chatbot & Automated COE Generation</h1>
+      <p class="meta">Client: Innodata — Cebu, Philippines · Role: AI Solution Architect (Project Lead)</p>
+      <p class="lede">An employee‑first AI assistant that answers HR Policies, Legal, and Compliance questions in seconds and generates Certificates of Employment on demand—securely, accurately, and audit‑ready.</p>
+      <div class="stats">
+        <div class="stat"><div class="num">55–65%</div><div class="label">Ticket deflection</div></div>
+        <div class="stat"><div class="num">&lt;30 min</div><div class="label">COE turnaround</div></div>
+        <div class="stat"><div class="num">0</div><div class="label">Critical audit issues</div></div>
+        <div class="stat"><div class="num">12 wks</div><div class="label">MVP → Rollout</div></div>
+      </div>
+      <figure class="mock">
+        <img src="/assets/hero-chatbot-mockup.png" alt="HR AI Chatbot and COE workflow mockup">
+      </figure>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="grid">
+      <article class="card">
+        <h2>Objective</h2>
+        <p>Reduce HR backlog and response times by deploying a secure, policy‑aware AI assistant that answers employee queries on HR Policies, Legal, and Compliance and automates Certificate of Employment creation with correct templates, approvals, and delivery.</p>
+      </article>
+
+      <article class="card">
+        <h2>Role</h2>
+        <ul class="list">
+          <li>Project lead across discovery → delivery → rollout</li>
+          <li>Architecture: RAG pipeline, guardrails, RBAC, integrations</li>
+          <li>KPI design, UAT, training, change management</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Solution Highlights</h2>
+        <ul class="list">
+          <li>RAG assistant on watsonx.ai with curated HR knowledge</li>
+          <li>Prompt guardrails and role‑based views (Employee/HR)</li>
+          <li>Automated COE templates, e‑sign, and audit trail</li>
+          <li>Field‑level masking and encrypted data flows</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Technologies</h2>
+        <div class="chips">
+          <span class="chip">IBM watsonx.ai</span>
+          <span class="chip">RAG / Vector Search</span>
+          <span class="chip">Secure Connectors</span>
+          <span class="chip">RBAC</span>
+          <span class="chip">Workflow & e‑sign</span>
+          <span class="chip">Analytics</span>
+        </div>
+      </article>
+    </div>
+
+    <blockquote class="quote">
+      “Our team finally gets to focus on complex cases. Routine questions resolve instantly,
+      and COEs arrive the same day. It feels like the process works for us now.”
+      <cite>— HR Operations Lead, Innodata</cite>
+    </blockquote>
+
+    <a class="back" href="/">← Back to Portfolio</a>
+  </main>
+
+  <footer>
+    Contact: johnderickgo@gmail.com · San Juan, Metro Manila, Philippines
+  </footer>
+</body>
+</html>
